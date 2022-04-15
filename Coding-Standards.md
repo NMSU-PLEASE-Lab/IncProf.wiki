@@ -8,4 +8,4 @@ Doxygen-compatible commenting.
 
 3-space indent; no tabs anywhere ever; camelCased functions & variables; CamelCased classes; no underscores in names; good code, keyword, and operator spacing.
 
-PyDoc-compatible commenting.
+PyDoc-compatible commenting. TODO: Use python 3.5+ type hinting.
